@@ -1,0 +1,53 @@
+country_name,iso3,material,production_mt,reserves_mt,est_cost_index
+Chile,CHL,Copper,5000000,190000000,35
+Peru,PER,Copper,2600000,120000000,30
+Democratic Republic of the Congo,COD,Copper,2500000,31000000,45
+China,CHN,Copper,1700000,27000000,40
+United States,USA,Copper,1100000,48000000,50
+Russia,RUS,Copper,910000,62000000,42
+Indonesia,IDN,Copper,920000,24000000,38
+Australia,AUS,Copper,800000,100000000,48
+Zambia,ZMB,Copper,770000,21000000,44
+Mexico,MEX,Copper,750000,53000000,36
+Kazakhstan,KAZ,Copper,600000,20000000,40
+Canada,CAN,Copper,480000,11000000,52
+Poland,POL,Copper,390000,32000000,55
+Australia,AUS,Lithium,86000,6200000,40
+Chile,CHL,Lithium,44000,9300000,30
+China,CHN,Lithium,33000,3000000,35
+Argentina,ARG,Lithium,9600,3600000,38
+Brazil,BRA,Lithium,5000,390000,45
+Zimbabwe,ZWE,Lithium,3400,310000,50
+Portugal,PRT,Lithium,380,60000,60
+Canada,CAN,Lithium,500,930000,55
+United States,USA,Lithium,1000,1100000,58
+Democratic Republic of the Congo,COD,Cobalt,170000,4000000,35
+Indonesia,IDN,Cobalt,27000,600000,38
+Russia,RUS,Cobalt,8800,250000,45
+Australia,AUS,Cobalt,4600,1500000,50
+Canada,CAN,Cobalt,4000,220000,55
+Cuba,CUB,Cobalt,3800,500000,48
+Philippines,PHL,Cobalt,2700,260000,42
+Papua New Guinea,PNG,Cobalt,3000,220000,45
+Madagascar,MDG,Cobalt,3000,100000,46
+Morocco,MAR,Cobalt,2300,14000,48
+China,CHN,Cobalt,2500,140000,40
+Indonesia,IDN,Nickel,1800000,55000000,30
+Philippines,PHL,Nickel,400000,4800000,35
+Russia,RUS,Nickel,220000,7500000,42
+New Caledonia,NCL,Nickel,190000,7100000,48
+Australia,AUS,Nickel,160000,24000000,50
+Canada,CAN,Nickel,130000,2200000,52
+China,CHN,Nickel,110000,4200000,40
+Brazil,BRA,Nickel,89000,16000000,44
+United States,USA,Nickel,17000,340000,58
+China,CHN,Silicon,6600000,50000000,25
+Russia,RUS,Silicon,620000,10000000,40
+Brazil,BRA,Silicon,400000,8000000,38
+Norway,NOR,Silicon,380000,5000000,52
+United States,USA,Silicon,310000,6000000,55
+France,FRA,Silicon,120000,2000000,58
+Malaysia,MYS,Silicon,150000,3000000,42
+Iceland,ISL,Silicon,100000,1500000,50
+Spain,ESP,Silicon,60000,1000000,56
+Bhutan,BTN,Silicon,80000,800000,45
